@@ -1,4 +1,3 @@
-```
 # 🚀 Flask + PostgreSQL (Dockerized App)
 
 This project is a **Dockerized Flask web application** connected to a **PostgreSQL database**, designed as a DevOps sample project.  
@@ -24,28 +23,29 @@ It demonstrates how to use **Docker Compose** to run multi-container application
 
 ---
 
-
-```
-
 ## 📂 Project Structure
-
-flask-docker-app/
- │
- ├── app/
- │   └── app.py              # Flask application code
- ├── Dockerfile              # Docker image definition for Flask
- ├── docker-compose.yml      # Docker Compose configuration
- ├── requirements.txt        # Python dependencies
- ├── .env                    # Environment variables (excluded from GitHub)
- └── README.md               # Project documentation
-
-### Start the containers:
-
 ```
+flask-docker-app/
+│
+├── app/
+│   └── app.py              # Flask application code
+├── Dockerfile              # Docker image definition for Flask
+├── docker-compose.yml      # Docker Compose configuration
+├── requirements.txt        # Python dependencies
+├── .env                    # Environment variables (excluded from GitHub)
+└── README.md               # Project documentation
+```
+
+---
+
+## ⚙️ How to Run the Project
+
+### 1️⃣ Start the containers:
+```bash
 docker compose up -d
+```
 
-
-Access the app in your browser:
-
+### 2️⃣ Access the app in your browser:
+```
 http://localhost:5000
 ```
