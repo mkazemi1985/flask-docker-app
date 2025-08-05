@@ -1,0 +1,22 @@
+version: "3.8"
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env           # Load environment variables from .env
+    depends_on:
+      - db
+
+  db:
+    image: postgres:14
+    restart: always
+    env_file:
+      - .env           # Load environment variables from .env
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:
